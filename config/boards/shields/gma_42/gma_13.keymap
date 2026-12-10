@@ -36,7 +36,7 @@
                 compatible = "zmk,combos";
                       
                 
-                COMBO(extra, &tog 1, 11 13)
+                COMBO(extra, &tog 1, 11 3)
      
         };
 
@@ -73,12 +73,12 @@
             display-name = "Function";
 
             bindings =<
-                &trans      &kp UP   &trans    &trans
-                &kp RIGHT      &kp DOWN    &kp LEFT    &trans
+                &trans      &trans   &trans    &trans
+                &trans      &trans    &trans    &trans
                 &trans      &trans    &trans    &trans
                 &trans  &trans
             >;
-            sensor-bindings = <&inc_dec_kp RIGHT LEFT>;
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
 
         };
 
@@ -86,8 +86,8 @@
             display-name = "Extra1";
 
             bindings =<
-                &trans      &kp UP   &trans    &trans
-                &kp RIGHT      &kp DOWN    &kp LEFT    &trans
+                &trans      &trans   &trans    &trans
+                &trans      &trans    &trans    &trans
                 &trans      &trans    &trans    &trans
                 &trans  &trans
             >;
@@ -98,8 +98,8 @@
             display-name = "Extra2";
 
             bindings =<
-                &trans      &kp UP   &trans    &trans
-                &kp RIGHT      &kp DOWN    &kp LEFT    &trans
+                &trans      &trans    &trans    &trans
+                &trans      &trans    &trans    &trans
                 &trans      &trans    &trans    &trans
                 &trans  &trans
             >;
@@ -110,8 +110,8 @@
             display-name = "Extra3";
 
             bindings =<
-                &trans      &kp UP   &trans    &trans
-                &kp RIGHT      &kp DOWN    &kp LEFT    &trans
+                &trans      &trans   &trans    &trans
+                &trans      &trans    &trans    &trans
                 &trans      &trans    &trans    &trans
                 &trans  &trans
             >;
